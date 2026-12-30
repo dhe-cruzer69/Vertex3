@@ -1,4 +1,4 @@
-# x4-sandbox
+# Vertex3
 
 Policy-gated, auditable process execution for X4 agents.
 
